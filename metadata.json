@@ -1,0 +1,6 @@
+{
+  "name": "قاعة الياقوت",
+  "description": "الموقع الرسمي التفاعلي لقاعة الياقوت للمناسبات بجدة (أبحر الشمالية) - عروض حفلات التخرج والمناسبات، حاسبة التكاليف التفاعلية، باني البوفيه الماسي، ومساعد التخطيط الذكي بالذكاء الاصطناعي.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
